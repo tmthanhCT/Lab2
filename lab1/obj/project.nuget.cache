@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "9qG8c9YYH1w=",
+  "success": true,
+  "projectFilePath": "C:\\informationTechnology\\Simester5\\Applied Programming and Design Principles\\Labs\\My_lab\\lab1\\lab1\\lab1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.20\\microsoft.dotnet.ilcompiler.8.0.20.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.20\\microsoft.net.illink.tasks.8.0.20.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.20\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}

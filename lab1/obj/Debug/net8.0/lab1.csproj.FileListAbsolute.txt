@@ -1,0 +1,14 @@
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\bin\Debug\net8.0\lab1.exe
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\bin\Debug\net8.0\lab1.deps.json
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\bin\Debug\net8.0\lab1.runtimeconfig.json
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\bin\Debug\net8.0\lab1.dll
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\bin\Debug\net8.0\lab1.pdb
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\obj\Debug\net8.0\lab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\obj\Debug\net8.0\lab1.AssemblyInfoInputs.cache
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\obj\Debug\net8.0\lab1.AssemblyInfo.cs
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\obj\Debug\net8.0\lab1.csproj.CoreCompileInputs.cache
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\obj\Debug\net8.0\lab1.dll
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\obj\Debug\net8.0\refint\lab1.dll
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\obj\Debug\net8.0\lab1.pdb
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\obj\Debug\net8.0\lab1.genruntimeconfig.cache
+C:\informationTechnology\Simester5\Applied Programming and Design Principles\Labs\My_lab\lab1\lab1\obj\Debug\net8.0\ref\lab1.dll

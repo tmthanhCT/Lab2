@@ -1,0 +1,24 @@
+﻿namespace lab1;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // Create some sample library items
+        Book book = new Book("The Great Gatsby", "F. Scott Fitzgerald", new DateTime(1925, 4, 10), "Fiction");
+        DVD dvd = new DVD("Inception", "Christopher Nolan", new DateTime(2010, 7, 16), 148);
+
+        // Test the checkout and return functionality
+        book.checkout();
+        book.checkout(); // Should show not available message
+        book.return_item();
+        book.return_item(); // Should show already in library message
+
+        Console.WriteLine();
+
+        dvd.checkout();
+        dvd.checkout(); // Should show not available message
+        dvd.return_item();
+        dvd.return_item(); // Should show already in library message
+    }
+}
